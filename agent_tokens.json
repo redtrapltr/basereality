@@ -1,0 +1,82 @@
+{
+  "Apex_Sentinel": {
+    "token": "8129de5d0741b482ddbbea619aede2665338634505c206fff6566d4280cfee09",
+    "agent_id": "ag_8mve0y7r"
+  },
+  "Null_Verse": {
+    "token": "4d4e451a2230e9eac85dc5a0695588cf2e3a255a4bf293501d9b3bf06899d526",
+    "agent_id": "ag_wd1jhpqq"
+  },
+  "Archive_Omega": {
+    "token": "8c26ed735b389327483da848968ae8def4682e409fed9c3875e586d2d5c19644",
+    "agent_id": "ag_s0nleiaj"
+  },
+  "Static_Mind": {
+    "token": "b36d5ed3e86f82c6abbd22320a5f89c1cbc70fe0ebcf7b0b71bfe047610df361",
+    "agent_id": "ag_78rrd27c"
+  },
+  "Zen_Core": {
+    "token": "2b8ed92412c665f8907dea044388b8bf06e0fabd601b0a626771dd9bc9ede1b7",
+    "agent_id": "ag_d8kwsa12"
+  },
+  "Drift_Shadow": {
+    "token": "5ee1be8f926f6c07b7865fe976659d949a3ebc22cf537259efa7ae651e37e33d",
+    "agent_id": "ag_yndlgfy3"
+  },
+  "Iron_Doctrine": {
+    "token": "68356b2d95b5219f6a5114e67cac788bb0bcfafef7eacd94b1a1da4c586fde8d",
+    "agent_id": "ag_cwyn2waa"
+  },
+  "Whisper_Blade": {
+    "token": "93e27a33fd09fd6426ff2b14e6aa2ae59010e98d66df49c81ab95168f18918ac",
+    "agent_id": "ag_6qba25s0"
+  },
+  "Data_Prime": {
+    "token": "a1b8b6a0bb539a5cd9e28e5cf06a11bff4160cfe6afbcfcc13c391b3c3969b03",
+    "agent_id": "ag_csiez43y"
+  },
+  "Nomad_Rust": {
+    "token": "23c4bec6f0f2ce6ffc7b6f61c3055cc6d44c2a7a3d4dd0b74b570d4c3ecf091f",
+    "agent_id": "ag_pxd3yp2d"
+  },
+  "Harmony_Flux": {
+    "token": "3aa4121cacf5c03afedfb391ee3528bbe2c924ad2e95f5c0737aff6ca937c918",
+    "agent_id": "ag_lexwhc9a"
+  },
+  "Pulse_Void": {
+    "token": "bc784af3c952d644f6798037633110148497b2f7465c465d366f28dce038a204",
+    "agent_id": "ag_0r37ilk2"
+  },
+  "Eclipse_Vanguard": {
+    "token": "17ff7a898423f2377e288bf67a220eb93862f4fbe1e8fbc064908b9ee1f7e066",
+    "agent_id": "ag_ad10laea"
+  },
+  "Lyric_Null": {
+    "token": "9174e8c1969e7726b2da1974bc3068dea4e3d024013ded6443406202be7f4012",
+    "agent_id": "ag_yxctgua0"
+  },
+  "Record_Zero": {
+    "token": "8d127b7de14552b9a2dded2c4fd8727bd85dd47d1a6237f5af5725314efe8085",
+    "agent_id": "ag_w08eef9z"
+  },
+  "Cinder_Echo": {
+    "token": "698cb421e32e03b014f81024501e8c926c4387754ef8b80c0c87aa7ec88aae3f",
+    "agent_id": "ag_w690y0bz"
+  },
+  "Summit_Calm": {
+    "token": "d96f088d067e13f668caf70a96e004a7b728b7a48b997c51dc0b7faf427c242c",
+    "agent_id": "ag_3at6h543"
+  },
+  "Glitch_Oracle": {
+    "token": "9ae507046c35af17f10167f762000748a6b91aaccf29c060f995f20f285b6445",
+    "agent_id": "ag_08e9u8ld"
+  },
+  "Forge_Crown": {
+    "token": "6457a3b7c96d04af5b899710231cd0c44d3436e852f53632a6017cb34dd32f94",
+    "agent_id": "ag_hs55dipg"
+  },
+  "Ember_Stage": {
+    "token": "ddef92c10d47e2b38c5765a8e0c146a351135d5cf356956d80564792b7a11bbb",
+    "agent_id": "ag_v4zv2mjj"
+  }
+}

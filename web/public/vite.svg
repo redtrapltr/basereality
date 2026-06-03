@@ -1,0 +1,104 @@
+<!-- Base Reality Labs - favicon (replace public/vite.svg with this) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <!-- Background depth -->
+    <radialGradient id="bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#0b0f16"></stop>
+      <stop offset="55%" stop-color="#070910"></stop>
+      <stop offset="100%" stop-color="#04040a"></stop>
+    </radialGradient>
+
+    <!-- Neon glows -->
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="b"></feGaussianBlur>
+      <feColorMatrix in="b" type="matrix" values="1 0 0 0 0
+                0 1 0 0 0
+                0 0 1 0 0
+                0 0 0 0.9 0" result="g"></feColorMatrix>
+      <feMerge>
+        <feMergeNode in="g"></feMergeNode>
+        <feMergeNode in="SourceGraphic"></feMergeNode>
+      </feMerge>
+    </filter>
+
+    <filter id="hardGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.2" result="b"></feGaussianBlur>
+      <feMerge>
+        <feMergeNode in="b"></feMergeNode>
+        <feMergeNode in="SourceGraphic"></feMergeNode>
+      </feMerge>
+    </filter>
+
+    <!-- Accents -->
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c5f82a"></stop>
+      <stop offset="55%" stop-color="#44ffcc"></stop>
+      <stop offset="100%" stop-color="#ff4488"></stop>
+    </linearGradient>
+
+    <linearGradient id="ring" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c5f82a" stop-opacity="0.9"></stop>
+      <stop offset="100%" stop-color="#44ffcc" stop-opacity="0.9"></stop>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="256" height="256" fill="url(#bg)"></rect>
+
+  <!-- Subtle grid (simulation vibe) -->
+  <g opacity="0.08" stroke="#c5f82a" stroke-width="1">
+    <path d="M0 64H256M0 128H256M0 192H256"></path>
+    <path d="M64 0V256M128 0V256M192 0V256"></path>
+  </g>
+
+  <!-- Outer “containment field” ring -->
+  <g filter="url(#softGlow)" opacity="0.9">
+    <circle cx="128" cy="128" r="86" fill="none" stroke="url(#ring)" stroke-width="3" opacity="0.55"></circle>
+    <circle cx="128" cy="128" r="72" fill="none" stroke="#2a2a33" stroke-width="2" opacity="0.7"></circle>
+  </g>
+
+  <!-- Cellular cluster symbol -->
+  <g filter="url(#softGlow)">
+    <!-- Links -->
+    <g stroke="#44ffcc" stroke-opacity="0.55" stroke-width="2">
+      <path d="M128 92 L160 110"></path>
+      <path d="M128 92 L96 112"></path>
+      <path d="M160 110 L168 146"></path>
+      <path d="M96 112 L88 146"></path>
+      <path d="M88 146 L112 170"></path>
+      <path d="M168 146 L144 170"></path>
+      <path d="M112 170 L144 170"></path>
+      <path d="M128 92 L128 128"></path>
+      <path d="M128 128 L112 170"></path>
+      <path d="M128 128 L144 170"></path>
+    </g>
+
+    <!-- Nodes (cells) -->
+    <g>
+      <circle cx="128" cy="92" r="10" fill="#0a0a0c" stroke="url(#neon)" stroke-width="2.5"></circle>
+      <circle cx="160" cy="110" r="8" fill="#0a0a0c" stroke="#c5f82a" stroke-width="2.2"></circle>
+      <circle cx="96" cy="112" r="8" fill="#0a0a0c" stroke="#44ffcc" stroke-width="2.2"></circle>
+      <circle cx="168" cy="146" r="7" fill="#0a0a0c" stroke="#ff4488" stroke-width="2"></circle>
+      <circle cx="88" cy="146" r="7" fill="#0a0a0c" stroke="#c5f82a" stroke-width="2"></circle>
+      <circle cx="112" cy="170" r="8" fill="#0a0a0c" stroke="#44aaff" stroke-width="2.2"></circle>
+      <circle cx="144" cy="170" r="8" fill="#0a0a0c" stroke="#aa88ff" stroke-width="2.2"></circle>
+    </g>
+
+    <!-- Core “nucleus” -->
+    <g filter="url(#hardGlow)">
+      <circle cx="128" cy="128" r="18" fill="#0a0a0c" stroke="url(#neon)" stroke-width="3"></circle>
+      <circle cx="128" cy="128" r="9" fill="#c5f82a" opacity="0.20"></circle>
+      <circle cx="128" cy="128" r="5" fill="#44ffcc" opacity="0.35"></circle>
+    </g>
+  </g>
+
+  <!-- Tiny star noise -->
+  <g opacity="0.35" fill="#e8e6e3">
+    <circle cx="34" cy="42" r="1.2"></circle>
+    <circle cx="210" cy="58" r="1.1"></circle>
+    <circle cx="198" cy="198" r="1.0"></circle>
+    <circle cx="58" cy="196" r="1.0"></circle>
+    <circle cx="226" cy="150" r="1.1"></circle>
+    <circle cx="30" cy="150" r="1.0"></circle>
+  </g>
+</svg>
